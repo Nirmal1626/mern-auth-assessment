@@ -7,7 +7,11 @@
     "start": "node src/server.js",
     "dev": "nodemon src/server.js"
   },
-  "keywords": ["mern", "auth", "jwt"],
+  "keywords": [
+    "mern",
+    "auth",
+    "jwt"
+  ],
   "author": "Nirmal Kumar",
   "license": "MIT",
   "type": "commonjs",
@@ -20,6 +24,7 @@
     "express-validator": "^7.2.1",
     "helmet": "^8.1.0",
     "jsonwebtoken": "^9.0.2",
+    "mongodb-memory-server": "^11.2.0",
     "mongoose": "^8.15.0",
     "morgan": "^1.10.0"
   },
