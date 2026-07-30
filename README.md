@@ -14,9 +14,9 @@ Full-stack **MERN** authentication app for the internship technical assessment.
 
 | Item | URL |
 |------|-----|
-| **Frontend (Vercel)** | _add after deploy_ |
-| **Backend (Render)** | _add after deploy_ |
-| **GitHub** | _add after push_ |
+| **Frontend (Vercel)** | _deploy next — see below_ |
+| **Backend (Render)** | _deploy next — see below_ |
+| **GitHub** | https://github.com/Nirmal1626/mern-auth-assessment |
 
 ---
 
