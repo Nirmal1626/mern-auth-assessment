@@ -14,8 +14,8 @@ Full-stack **MERN** authentication app for the internship technical assessment.
 
 | Item | URL |
 |------|-----|
-| **Frontend (Vercel)** | _deploy next — see below_ |
-| **Backend (Render)** | _deploy next — see below_ |
+| **Frontend (Vercel)** | https://frontend-eta-ten-i6k913d2kd.vercel.app |
+| **Backend (Railway)** | https://mern-auth-api-production-480b.up.railway.app |
 | **GitHub** | https://github.com/Nirmal1626/mern-auth-assessment |
 
 ---
@@ -29,8 +29,8 @@ Full-stack **MERN** authentication app for the internship technical assessment.
 | Database | MongoDB (Atlas free tier for prod) | Flexible user docs, easy MERN fit |
 | Auth | `jsonwebtoken` + `bcryptjs` | Industry-standard JWT + password hashing |
 | Deploy FE | Vercel | Ideal for static/Vite apps |
-| Deploy BE | Render | Easy Node web services + env vars |
-| DB cloud | MongoDB Atlas | Free tier, managed, TLS |
+| Deploy BE | Railway | Easy Node web services + Mongo plugin |
+| DB cloud | MongoDB (Railway) | Managed Mongo next to the API |
 
 ---
 
@@ -133,23 +133,17 @@ Full write-up: [`ARCHITECTURE.md`](./ARCHITECTURE.md)
 
 ## Deployment checklist
 
-### MongoDB Atlas
+### Backend + DB (Railway)
 
-1. Create free cluster  
-2. Network Access → allow `0.0.0.0/0` (or Render IPs)  
-3. Database user + connection string  
-
-### Backend (Render)
-
-1. New **Web Service** from this repo, root `backend`  
-2. Build: `npm install` · Start: `npm start`  
-3. Env: `MONGODB_URI`, `JWT_ACCESS_SECRET`, `JWT_REFRESH_SECRET`, `CLIENT_URL` (Vercel URL), `NODE_ENV=production`, `COOKIE_SECURE=true`  
+1. Create project → add **MongoDB** plugin + **Node** service (`backend` root)  
+2. Set env: `MONGODB_URI` (from Mongo plugin), `JWT_*`, `CLIENT_URL` (Vercel URL), `NODE_ENV=production`, `COOKIE_SECURE=true`  
+3. Deploy → public domain (example: `https://mern-auth-api-production-480b.up.railway.app`)  
 
 ### Frontend (Vercel)
 
-1. Import repo, root `frontend`  
+1. Import / deploy `frontend`  
 2. Framework: Vite  
-3. Env: `VITE_API_URL=https://your-api.onrender.com`  
+3. Env: `VITE_API_URL=https://your-api.up.railway.app`  
 
 ---
 

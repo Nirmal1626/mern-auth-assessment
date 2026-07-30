@@ -121,18 +121,18 @@ Security extras:
 
 ## 5. Deployment platforms (and why)
 
-### Database — **MongoDB Atlas**
+### Database — **MongoDB on Railway**
 
-- Managed MongoDB free tier  
-- Works from Render without running Mongo on the same host  
-- Connection string via `MONGODB_URI`  
+- Managed MongoDB plugin on the same Railway project  
+- Private networking (`mongodb.railway.internal`) for the API  
+- Connection string injected as `MONGODB_URI`  
 
-### Backend — **Render** (Web Service)
+### Backend — **Railway** (Web Service)
 
-- First-class Node/Express support  
-- Env vars UI for secrets  
-- Public HTTPS URL for the SPA to call  
-- Free/starter tier is enough for assessment demos  
+- Docker/Nixpacks Node deploy for Express  
+- Env vars UI for JWT secrets + `CLIENT_URL`  
+- Public HTTPS domain for the SPA  
+- Easy Mongo + API colocation  
 
 ### Frontend — **Vercel**
 
@@ -143,7 +143,7 @@ Security extras:
 
 ### Cross-origin cookies
 
-Because FE (Vercel) and BE (Render) are different sites:
+Because FE (Vercel) and BE (Railway) are different sites:
 
 - Backend: `credentials: true` CORS + `CLIENT_URL` exact origin  
 - Cookie: `SameSite=None; Secure` in production  
